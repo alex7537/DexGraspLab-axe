@@ -43,8 +43,9 @@ CUDA_HOME=/usr/local/cuda-12.8 MAX_JOBS=2 \
 ```
 
 Robot USD/URDF files, hand models, table and object assets live in `assets/`.
-They are supplied separately; see [asset layout and requirements](docs/assets.md).
-A source-only clone needs these assets before running simulation. The collection catalog is
+Download the [starter asset release](https://github.com/richardLi9903/DexGraspLab/releases/tag/assets-v0.1.0)
+(robot, hand, table and 15 objects), then follow the [extraction instructions](docs/assets.md).
+The starter package supports the default collection workflow. The collection catalog is
 `src/dexgrasplab/sim/scenes/targets_catalog.json`; paths are relative to the
 repository root. V30 uses `src/dexgrasplab/rl/data/`.
 
@@ -69,6 +70,9 @@ lift when the object root rises at least 2.5 cm and the wrist reaches its target
 ## V30
 
 The retained checkpoint and its model configuration are in `models/v30/`.
+V30 training and the DGN showcase also require the DGN object assets described
+in [the asset guide](docs/assets.md#v30-and-dgn-assets); these are not part of
+the starter release.
 
 ```bash
 scripts/isaac_python.sh workflows/rl/a2d_power_grasp/play.py \
