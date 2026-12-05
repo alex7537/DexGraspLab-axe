@@ -1,10 +1,23 @@
 # DexGraspLab
 
-A2D grasp data collection and the retained V30 reinforcement learning policy.
-The runtime uses Isaac Lab scenes, articulations, reset events, sensors and
-inverse kinematics directly.
+**A Dexterous Grasp Pose and Arm Trajectory Generation Pipeline from Object Meshes**
+
+DexGraspLab uses object meshes to sample dexterous grasp poses, plan arm
+trajectories with cuRobo, and collect grasp-and-lift demonstrations in Isaac Lab.
+It also includes the retained V30 reinforcement learning hand policy.
+
+![V30 multi-object grasp showcase](docs/media/v30-grasp-showcase.gif)
+
+*Original V30 showcase: 25 selected rollouts on training objects at 50 g.
+The Isaac Sim 6.2 runtime was validated separately.
+[Rollout metadata](docs/media/v30-grasp-showcase.json).*
 
 ## Runtime
+
+```bash
+git clone --recurse-submodules https://github.com/richardLi9903/DexGraspLab.git
+cd DexGraspLab
+```
 
 Tested runtime: Python 3.12, Isaac Sim 6.2 and Isaac Lab 3.0
 (checkout `v3.0.0-9-g39394453c`), with PyTorch 2.11 / CUDA 12.8,

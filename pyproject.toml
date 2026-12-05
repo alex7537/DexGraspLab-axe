@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dexgrasplab"
 version = "0.1.0"
-description = "A2D grasp data collection and V30 reinforcement learning in Isaac Lab"
+description = "Dexterous grasp pose and arm trajectory generation from object meshes in Isaac Lab"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["hydra-core>=1.3.2,<1.5"]
