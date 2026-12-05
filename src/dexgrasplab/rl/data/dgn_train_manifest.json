@@ -1,0 +1,5539 @@
+{
+  "version": 1,
+  "train_objects": [
+    {
+      "id": "dgn0033",
+      "name": "sem_CellPhone_4322e0ac9d897177f7df9f2cbbf98673",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CellPhone_4322e0ac9d897177f7df9f2cbbf98673/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.49922,
+            -0.500861,
+            -0.500768,
+            -0.499149
+          ],
+          "z": 0.03429
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "CellPhone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn0034",
+      "name": "sem_Vase_c61fb2d0f5e3daa5edd4171cd40b3feb",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Vase_c61fb2d0f5e3daa5edd4171cd40b3feb/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707107,
+            0.00018,
+            0.000561,
+            -0.707106
+          ],
+          "z": 0.07056
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Vase",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0134",
+      "name": "core_jar_3976bd1f61e4b5c95d878ba9ec3c0d6a",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_3976bd1f61e4b5c95d878ba9ec3c0d6a/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.706761,
+            0.707451,
+            0.001216,
+            0.001215
+          ],
+          "z": 0.03707
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn0145",
+      "name": "sem_Book_f3671892b7732d98f660746ea5b1e425",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_f3671892b7732d98f660746ea5b1e425/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500039,
+            -0.499961,
+            0.500049,
+            0.499951
+          ],
+          "z": 0.05902
+        }
+      ],
+      "stable_pose_ids": [
+        4
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn0151",
+      "name": "sem_SodaCan_a8e19b9337486f7c7a8bb04de252a4a",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_SodaCan_a8e19b9337486f7c7a8bb04de252a4a/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000248,
+            1.0,
+            -4.5e-05,
+            0.00044
+          ],
+          "z": 0.0677
+        },
+        {
+          "quat_wxyz": [
+            0.707082,
+            -0.000481,
+            0.00015,
+            -0.707131
+          ],
+          "z": 0.06764
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "SodaCan",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0169",
+      "name": "mujoco_Schleich_Lion_Action_Figure",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_Schleich_Lion_Action_Figure/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            1e-06,
+            -0.005577,
+            8.1e-05,
+            0.999984
+          ],
+          "z": 0.04015
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "toys_figures",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn0176",
+      "name": "sem_VideoGameConsole_2cd14a3a14c7b060eedfca8b846d3b01",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_VideoGameConsole_2cd14a3a14c7b060eedfca8b846d3b01/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            3.4e-05,
+            3.6e-05,
+            -0.71357,
+            0.700584
+          ],
+          "z": 0.03568
+        },
+        {
+          "quat_wxyz": [
+            -0.694059,
+            -0.719917,
+            0.000641,
+            -0.000664
+          ],
+          "z": 0.03541
+        },
+        {
+          "quat_wxyz": [
+            -1.0,
+            -0.000282,
+            -0.000544,
+            -5e-06
+          ],
+          "z": 0.02874
+        },
+        {
+          "quat_wxyz": [
+            -5e-06,
+            0.0,
+            -0.999653,
+            0.026353
+          ],
+          "z": 0.02703
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "VideoGameConsole",
+      "subset_group": "electronics",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn0236",
+      "name": "sem_FoodItem_16afaf11b6a9578444d3a157597f918b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_16afaf11b6a9578444d3a157597f918b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500048,
+            0.500023,
+            -0.499952,
+            0.499977
+          ],
+          "z": 0.04494
+        },
+        {
+          "quat_wxyz": [
+            -2.8e-05,
+            -0.0,
+            -1.0,
+            -4.3e-05
+          ],
+          "z": 0.06519
+        },
+        {
+          "quat_wxyz": [
+            -1.0,
+            4.3e-05,
+            -2.8e-05,
+            0.0
+          ],
+          "z": 0.06519
+        },
+        {
+          "quat_wxyz": [
+            0.499979,
+            -0.49999,
+            0.50002,
+            0.50001
+          ],
+          "z": 0.04494
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn0300",
+      "name": "core_bottle_2d912be96504cb8cd5473a45f1da0225",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_2d912be96504cb8cd5473a45f1da0225/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499454,
+            0.500558,
+            -0.499566,
+            -0.500421
+          ],
+          "z": 0.07597
+        }
+      ],
+      "stable_pose_ids": [
+        4
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0465",
+      "name": "sem_ToyFigure_5849956e579b006674c7221f16c9f5a2",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_5849956e579b006674c7221f16c9f5a2/object.usd",
+      "scale": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.067715,
+            0.703637,
+            -0.704096,
+            0.067514
+          ],
+          "z": 0.08178
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn0507",
+      "name": "core_camera_cef23409b1a030d516fe5320f9715eef",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_camera_cef23409b1a030d516fe5320f9715eef/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.022258,
+            -0.70855,
+            -0.022272,
+            0.704958
+          ],
+          "z": 0.033
+        },
+        {
+          "quat_wxyz": [
+            0.024697,
+            -0.708853,
+            0.024739,
+            -0.70449
+          ],
+          "z": 0.033
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "camera",
+      "subset_group": "electronics",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn0517",
+      "name": "sem_ToyFigure_e9a1dcd815de9a224465423f9447321",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_e9a1dcd815de9a224465423f9447321/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -1.0,
+            0.000316,
+            7.4e-05,
+            0.000107
+          ],
+          "z": 0.06812
+        }
+      ],
+      "stable_pose_ids": [
+        4
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0550",
+      "name": "sem_PersonStanding_4b611ee8e34d07bbb967dfac36a4949b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_PersonStanding_4b611ee8e34d07bbb967dfac36a4949b/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.490335,
+            -0.508678,
+            0.40545,
+            0.580025
+          ],
+          "z": 0.02858
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "PersonStanding",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn0590",
+      "name": "core_jar_cdfe4639a2da7801d50406298c1adb95",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_cdfe4639a2da7801d50406298c1adb95/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707445,
+            0.706768,
+            0.000107,
+            0.000107
+          ],
+          "z": 0.0403
+        },
+        {
+          "quat_wxyz": [
+            0.500051,
+            0.499949,
+            -0.500016,
+            -0.499984
+          ],
+          "z": 0.04056
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn0591",
+      "name": "sem_ToyFigure_3088a06a2a41238fedcf241999f58538",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_3088a06a2a41238fedcf241999f58538/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.7419,
+            -0.67051,
+            0.000168,
+            0.000616
+          ],
+          "z": 0.02603
+        },
+        {
+          "quat_wxyz": [
+            -0.505529,
+            -0.498182,
+            -0.494454,
+            0.501767
+          ],
+          "z": 0.03353
+        },
+        {
+          "quat_wxyz": [
+            0.494021,
+            -0.494007,
+            -0.505896,
+            -0.505935
+          ],
+          "z": 0.03358
+        },
+        {
+          "quat_wxyz": [
+            -0.500672,
+            -0.499297,
+            0.505057,
+            0.494923
+          ],
+          "z": 0.02691
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0682",
+      "name": "core_bottle_e23f62bb4794ee6a7fdd0518ed16e820",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_e23f62bb4794ee6a7fdd0518ed16e820/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500093,
+            0.499892,
+            0.500198,
+            0.499816
+          ],
+          "z": 0.07376
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0700",
+      "name": "core_mug_73b8b6456221f4ea20d3c05c08e26f",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_73b8b6456221f4ea20d3c05c08e26f/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500001,
+            -0.499999,
+            0.5,
+            -0.5
+          ],
+          "z": 0.0612
+        },
+        {
+          "quat_wxyz": [
+            0.499899,
+            0.500101,
+            0.500052,
+            0.499948
+          ],
+          "z": 0.06118
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn0754",
+      "name": "core_cellphone_20e5a92f95731f04c4440dd41b08b3f4",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_20e5a92f95731f04c4440dd41b08b3f4/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -4.8e-05,
+            -0.707604,
+            4.9e-05,
+            0.706609
+          ],
+          "z": 0.02509
+        },
+        {
+          "quat_wxyz": [
+            -0.707069,
+            -0.000129,
+            0.707145,
+            0.000129
+          ],
+          "z": 0.02509
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn0756",
+      "name": "sem_FoodItem_835482e5c659ea2b4faf890907a2f219",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_835482e5c659ea2b4faf890907a2f219/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.215681,
+            0.672443,
+            0.701613,
+            0.095088
+          ],
+          "z": 0.01145
+        },
+        {
+          "quat_wxyz": [
+            -0.435316,
+            -0.383363,
+            0.566508,
+            -0.585322
+          ],
+          "z": 0.06262
+        },
+        {
+          "quat_wxyz": [
+            -0.380161,
+            -9.3e-05,
+            -8e-06,
+            0.92492
+          ],
+          "z": 0.03265
+        },
+        {
+          "quat_wxyz": [
+            0.685091,
+            -0.623933,
+            0.279521,
+            0.251448
+          ],
+          "z": 0.04639
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn0785",
+      "name": "sem_VideoGameController_d35f3e4b13fcc3f31f769745506a7c94",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_VideoGameController_d35f3e4b13fcc3f31f769745506a7c94/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499724,
+            -0.500155,
+            0.500219,
+            0.499901
+          ],
+          "z": 0.0322
+        },
+        {
+          "quat_wxyz": [
+            -0.498492,
+            0.501504,
+            -0.501507,
+            0.498488
+          ],
+          "z": 0.03217
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "VideoGameController",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn0787",
+      "name": "core_bottle_ae52386c7a6e25a1a666d1503f8e34ad",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_ae52386c7a6e25a1a666d1503f8e34ad/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499859,
+            0.500146,
+            -0.50001,
+            -0.499985
+          ],
+          "z": 0.06607
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0801",
+      "name": "sem_Vase_b615e58e79bd2aa1561dce3fe08634b7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Vase_b615e58e79bd2aa1561dce3fe08634b7/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -7.8e-05,
+            0.000494,
+            2e-06,
+            -1.0
+          ],
+          "z": 0.05936
+        }
+      ],
+      "stable_pose_ids": [
+        5
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Vase",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn0851",
+      "name": "sem_CerealBox_2ee85d45fe615a734322eb6f7ad3b3a2",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CerealBox_2ee85d45fe615a734322eb6f7ad3b3a2/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -5.2e-05,
+            -0.707107,
+            0.707107,
+            -0.0
+          ],
+          "z": 0.07065
+        },
+        {
+          "quat_wxyz": [
+            -1.0,
+            3.9e-05,
+            -3.8e-05,
+            -0.0
+          ],
+          "z": 0.07065
+        }
+      ],
+      "stable_pose_ids": [
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "CerealBox",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0862",
+      "name": "core_bottle_1ef68777bfdb7d6ba7a07ee616e34cd7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_1ef68777bfdb7d6ba7a07ee616e34cd7/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707259,
+            -0.706954,
+            -0.000606,
+            0.00061
+          ],
+          "z": 0.07509
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0952",
+      "name": "core_bottle_f9f67fe61dcf46d7e19818797f240d91",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_f9f67fe61dcf46d7e19818797f240d91/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499977,
+            0.500002,
+            0.500646,
+            0.499374
+          ],
+          "z": 0.07718
+        }
+      ],
+      "stable_pose_ids": [
+        6
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn0982",
+      "name": "core_mug_54f2d6a0b431839c99785666a0fe0255",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_54f2d6a0b431839c99785666a0fe0255/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500016,
+            -0.499984,
+            0.499976,
+            -0.500024
+          ],
+          "z": 0.03322
+        },
+        {
+          "quat_wxyz": [
+            0.29405,
+            0.29404,
+            0.64307,
+            0.643068
+          ],
+          "z": 0.03329
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn1006",
+      "name": "sem_CellPhone_77801d4e3e21c8d31962ed8178fb2189",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CellPhone_77801d4e3e21c8d31962ed8178fb2189/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499884,
+            -0.500043,
+            -0.500109,
+            -0.499964
+          ],
+          "z": 0.03642
+        },
+        {
+          "quat_wxyz": [
+            8.4e-05,
+            0.7072,
+            -7.4e-05,
+            -0.707014
+          ],
+          "z": 0.03642
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "CellPhone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1012",
+      "name": "sem_MilkCarton_313026b3dd934a8c66ab797924e689f7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_MilkCarton_313026b3dd934a8c66ab797924e689f7/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.007819,
+            -0.707012,
+            -0.707101,
+            -0.008943
+          ],
+          "z": 0.07391
+        },
+        {
+          "quat_wxyz": [
+            0.707107,
+            -2e-06,
+            -4.2e-05,
+            0.707107
+          ],
+          "z": 0.07445
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "MilkCarton",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1027",
+      "name": "mujoco_SAMe_200_KX7ZmOw47co",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_SAMe_200_KX7ZmOw47co/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -1.3e-05,
+            0.003631,
+            0.001014,
+            0.999993
+          ],
+          "z": 0.04052
+        },
+        {
+          "quat_wxyz": [
+            -0.502302,
+            -0.507085,
+            0.497502,
+            -0.493
+          ],
+          "z": 0.02521
+        },
+        {
+          "quat_wxyz": [
+            -0.00982,
+            0.0003,
+            -0.999658,
+            0.024239
+          ],
+          "z": 0.04046
+        },
+        {
+          "quat_wxyz": [
+            -0.506082,
+            0.499918,
+            -0.493829,
+            -0.500096
+          ],
+          "z": 0.02538
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1039",
+      "name": "sem_Vase_3183e96eceaa30252ac50ece4c6b57b0",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Vase_3183e96eceaa30252ac50ece4c6b57b0/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707107,
+            -8.9e-05,
+            -0.000494,
+            0.707107
+          ],
+          "z": 0.06669
+        }
+      ],
+      "stable_pose_ids": [
+        7
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Vase",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1044",
+      "name": "sem_Candle_489e6b1f8f38b7d8839a84b4ae4862d3",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Candle_489e6b1f8f38b7d8839a84b4ae4862d3/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.82133,
+            0.570418,
+            -0.003247,
+            -0.00541
+          ],
+          "z": 0.03232
+        },
+        {
+          "quat_wxyz": [
+            0.018821,
+            -0.000983,
+            -0.588373,
+            -0.80837
+          ],
+          "z": 0.03294
+        },
+        {
+          "quat_wxyz": [
+            0.999797,
+            -0.000633,
+            0.020099,
+            0.001169
+          ],
+          "z": 0.06116
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Candle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn1074",
+      "name": "core_cellphone_df768d07fc99eb30142bee3d28727203",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_df768d07fc99eb30142bee3d28727203/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707336,
+            0.003131,
+            -0.706864,
+            -0.003147
+          ],
+          "z": 0.03884
+        },
+        {
+          "quat_wxyz": [
+            -0.000251,
+            -0.707043,
+            0.000249,
+            0.70717
+          ],
+          "z": 0.03927
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1093",
+      "name": "ddg_kit_HeringTin",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/ddg_kit_HeringTin/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499805,
+            -0.50045,
+            -0.499901,
+            -0.499843
+          ],
+          "z": 0.03817
+        }
+      ],
+      "stable_pose_ids": [
+        1
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "ddg",
+      "category": "ddg",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1107",
+      "name": "core_bottle_5cbf1e8f31bae4cd67d1cb27b1ca00d7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_5cbf1e8f31bae4cd67d1cb27b1ca00d7/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499076,
+            -0.500939,
+            -0.49995,
+            -0.500033
+          ],
+          "z": 0.07041
+        }
+      ],
+      "stable_pose_ids": [
+        1
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1130",
+      "name": "core_bottle_46b5318e39afe48a30eaaf40a8a562c1",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_46b5318e39afe48a30eaaf40a8a562c1/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.706892,
+            0.707322,
+            -6.8e-05,
+            8.9e-05
+          ],
+          "z": 0.07514
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1183",
+      "name": "core_bottle_98f2bdf417a15ceaa5d6dc096343ac63",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_98f2bdf417a15ceaa5d6dc096343ac63/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500432,
+            0.49956,
+            -0.499503,
+            0.500505
+          ],
+          "z": 0.03313
+        },
+        {
+          "quat_wxyz": [
+            0.505876,
+            -0.506286,
+            -0.494056,
+            -0.493632
+          ],
+          "z": 0.02608
+        },
+        {
+          "quat_wxyz": [
+            -0.707109,
+            -0.707104,
+            -5e-06,
+            5e-06
+          ],
+          "z": 0.03319
+        },
+        {
+          "quat_wxyz": [
+            0.482695,
+            -0.431855,
+            -0.709765,
+            -0.277022
+          ],
+          "z": 0.02589
+        },
+        {
+          "quat_wxyz": [
+            -0.474947,
+            -0.417688,
+            -0.716925,
+            0.293222
+          ],
+          "z": 0.0259
+        },
+        {
+          "quat_wxyz": [
+            -0.710751,
+            -0.276063,
+            0.481217,
+            -0.432495
+          ],
+          "z": 0.02589
+        },
+        {
+          "quat_wxyz": [
+            0.418299,
+            0.473222,
+            0.292342,
+            -0.71807
+          ],
+          "z": 0.02589
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1209",
+      "name": "sem_Piano_3e2a452e802b178eb72f1eb118b6fbc3",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Piano_3e2a452e802b178eb72f1eb118b6fbc3/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707107,
+            -0.000186,
+            0.000213,
+            -0.707107
+          ],
+          "z": 0.05707
+        },
+        {
+          "quat_wxyz": [
+            -2.4e-05,
+            -0.707112,
+            -0.707102,
+            0.000261
+          ],
+          "z": 0.05687
+        }
+      ],
+      "stable_pose_ids": [
+        4,
+        6
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Piano",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1253",
+      "name": "sem_DrinkingUtensil_4ec31503deb053636c19a70b7478f722",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_DrinkingUtensil_4ec31503deb053636c19a70b7478f722/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000278,
+            -0.707106,
+            0.707107,
+            3e-05
+          ],
+          "z": 0.04459
+        },
+        {
+          "quat_wxyz": [
+            -1.0,
+            0.000239,
+            0.00012,
+            4e-06
+          ],
+          "z": 0.04459
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "DrinkingUtensil",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1258",
+      "name": "mujoco_Reebok_CLASSIC_LEGACY_II",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_Reebok_CLASSIC_LEGACY_II/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            5e-06,
+            0.013544,
+            -0.014506,
+            0.999803
+          ],
+          "z": 0.05955
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1300",
+      "name": "sem_FoodItem_4a1cc007d6e0754d18b14db3b83de9ff",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_4a1cc007d6e0754d18b14db3b83de9ff/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.507083,
+            0.493091,
+            -0.564225,
+            0.425887
+          ],
+          "z": 0.02879
+        },
+        {
+          "quat_wxyz": [
+            0.754326,
+            -0.040644,
+            -0.654045,
+            0.039575
+          ],
+          "z": 0.03251
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1310",
+      "name": "sem_Book_8daa30dd38bd5f5cd5bd8e7415322d0f",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_8daa30dd38bd5f5cd5bd8e7415322d0f/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499908,
+            0.500092,
+            0.499827,
+            -0.500173
+          ],
+          "z": 0.06214
+        },
+        {
+          "quat_wxyz": [
+            6.4e-05,
+            0.707056,
+            6.4e-05,
+            0.707157
+          ],
+          "z": 0.04859
+        },
+        {
+          "quat_wxyz": [
+            0.499908,
+            0.500092,
+            -0.499827,
+            -0.500173
+          ],
+          "z": 0.06214
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1325",
+      "name": "core_mug_b7e705de46ebdcc14af54ba5738cb1c5",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_b7e705de46ebdcc14af54ba5738cb1c5/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707097,
+            -0.707116,
+            1.5e-05,
+            1.5e-05
+          ],
+          "z": 0.04687
+        },
+        {
+          "quat_wxyz": [
+            -0.707106,
+            -0.707107,
+            -1.2e-05,
+            1.2e-05
+          ],
+          "z": 0.04688
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1334",
+      "name": "core_jar_a76b1bd56ffba0ccc9f016d57db96408",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_a76b1bd56ffba0ccc9f016d57db96408/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499981,
+            0.500004,
+            -0.499993,
+            0.500022
+          ],
+          "z": 0.06586
+        },
+        {
+          "quat_wxyz": [
+            -8.8e-05,
+            4.2e-05,
+            0.706934,
+            0.70728
+          ],
+          "z": 0.06583
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn1348",
+      "name": "sem_Vase_eedd27191cafb6752d8564c06b061019",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Vase_eedd27191cafb6752d8564c06b061019/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            1.0,
+            3.7e-05,
+            -4.9e-05,
+            -0.0
+          ],
+          "z": 0.05621
+        }
+      ],
+      "stable_pose_ids": [
+        6
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Vase",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1349",
+      "name": "core_bottle_ab51424e92acace2a1c3f37422b63004",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_ab51424e92acace2a1c3f37422b63004/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000213,
+            1.0,
+            2e-06,
+            -0.000252
+          ],
+          "z": 0.03162
+        },
+        {
+          "quat_wxyz": [
+            0.508123,
+            -0.221151,
+            -0.136661,
+            -0.821113
+          ],
+          "z": 0.03163
+        },
+        {
+          "quat_wxyz": [
+            -5e-06,
+            -9.8e-05,
+            -0.00021,
+            1.0
+          ],
+          "z": 0.03162
+        },
+        {
+          "quat_wxyz": [
+            1.4e-05,
+            -0.000101,
+            0.707467,
+            0.706747
+          ],
+          "z": 0.06751
+        },
+        {
+          "quat_wxyz": [
+            -0.460113,
+            -0.42324,
+            -0.265615,
+            0.733902
+          ],
+          "z": 0.03162
+        },
+        {
+          "quat_wxyz": [
+            0.422804,
+            0.461412,
+            -0.733037,
+            0.266444
+          ],
+          "z": 0.03162
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1369",
+      "name": "sem_Bottle_8cd9b10f611ac28e866a1445c8fba9da",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Bottle_8cd9b10f611ac28e866a1445c8fba9da/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            1.0,
+            0.000163,
+            -0.000835,
+            -1.2e-05
+          ],
+          "z": 0.07656
+        }
+      ],
+      "stable_pose_ids": [
+        6
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1389",
+      "name": "core_bottle_ab3795042c759b6798646029ad91cbbd",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_ab3795042c759b6798646029ad91cbbd/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.499888,
+            -0.500119,
+            -0.500162,
+            -0.499831
+          ],
+          "z": 0.07644
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1393",
+      "name": "sem_Book_6c467f08afa8c50e8ff650f628611182",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_6c467f08afa8c50e8ff650f628611182/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500052,
+            0.499716,
+            -0.499948,
+            -0.500284
+          ],
+          "z": 0.04034
+        },
+        {
+          "quat_wxyz": [
+            -0.486245,
+            0.513391,
+            0.51312,
+            -0.486521
+          ],
+          "z": 0.0293
+        },
+        {
+          "quat_wxyz": [
+            0.707008,
+            0.000167,
+            -0.707206,
+            -0.000166
+          ],
+          "z": 0.04035
+        },
+        {
+          "quat_wxyz": [
+            -0.707133,
+            -0.707081,
+            -0.0,
+            0.0
+          ],
+          "z": 0.02922
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1399",
+      "name": "sem_DrinkingUtensil_5b4f446bc0844d8a502ac88bde4dfaa5",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_DrinkingUtensil_5b4f446bc0844d8a502ac88bde4dfaa5/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.015901,
+            0.014586,
+            -0.751726,
+            0.659123
+          ],
+          "z": 0.0308
+        },
+        {
+          "quat_wxyz": [
+            -0.015805,
+            -0.523747,
+            -0.539364,
+            -0.659186
+          ],
+          "z": 0.02857
+        },
+        {
+          "quat_wxyz": [
+            0.659144,
+            -0.011964,
+            0.75181,
+            -0.012977
+          ],
+          "z": 0.03446
+        },
+        {
+          "quat_wxyz": [
+            0.658943,
+            0.752054,
+            0.009526,
+            -0.010889
+          ],
+          "z": 0.03104
+        },
+        {
+          "quat_wxyz": [
+            0.658803,
+            -0.524707,
+            -0.538745,
+            -0.020375
+          ],
+          "z": 0.02836
+        },
+        {
+          "quat_wxyz": [
+            0.018907,
+            -0.538451,
+            0.52467,
+            0.659116
+          ],
+          "z": 0.03352
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "DrinkingUtensil",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn1434",
+      "name": "sem_CerealBox_1bc88814b90df8c45a17ac5e1b4e4a4b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CerealBox_1bc88814b90df8c45a17ac5e1b4e4a4b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.0,
+            -0.707107,
+            -0.707107,
+            -5.2e-05
+          ],
+          "z": 0.07065
+        },
+        {
+          "quat_wxyz": [
+            -0.707107,
+            5.5e-05,
+            0.0,
+            -0.707107
+          ],
+          "z": 0.07065
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "CerealBox",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1456",
+      "name": "sem_Bottle_412289ded0359b326802d3678aa9d56b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Bottle_412289ded0359b326802d3678aa9d56b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707093,
+            0.000266,
+            0.00012,
+            -0.707121
+          ],
+          "z": 0.07645
+        }
+      ],
+      "stable_pose_ids": [
+        6
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1479",
+      "name": "sem_TapeDispenser_66b281a91f4da81d749d52b3e269018",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_TapeDispenser_66b281a91f4da81d749d52b3e269018/object.usd",
+      "scale": [
+        0.14,
+        0.14,
+        0.14
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707167,
+            0.707047,
+            5.2e-05,
+            -5.2e-05
+          ],
+          "z": 0.02716
+        },
+        {
+          "quat_wxyz": [
+            0.000173,
+            0.979812,
+            9.3e-05,
+            -0.19992
+          ],
+          "z": 0.06416
+        },
+        {
+          "quat_wxyz": [
+            -0.000774,
+            -0.001026,
+            -1e-05,
+            -0.999999
+          ],
+          "z": 0.0785
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "TapeDispenser",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1480",
+      "name": "sem_FoodItem_f97d7c4dcf09487f3496d63b70f4b8af",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_f97d7c4dcf09487f3496d63b70f4b8af/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500248,
+            -0.500649,
+            0.499988,
+            -0.499113
+          ],
+          "z": 0.03334
+        },
+        {
+          "quat_wxyz": [
+            0.707221,
+            0.706991,
+            -0.000543,
+            -0.001371
+          ],
+          "z": 0.03333
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1487",
+      "name": "core_cellphone_e30f2d19e9f44f6ab0cb879d4613195c",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_e30f2d19e9f44f6ab0cb879d4613195c/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.70761,
+            0.002248,
+            -0.706596,
+            0.002356
+          ],
+          "z": 0.03022
+        },
+        {
+          "quat_wxyz": [
+            -0.499625,
+            -0.49982,
+            0.500372,
+            -0.500183
+          ],
+          "z": 0.03036
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1499",
+      "name": "sem_VideoGameConsole_a6f20b00233b0a0dc3d7695e580af6c",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_VideoGameConsole_a6f20b00233b0a0dc3d7695e580af6c/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500086,
+            -0.499914,
+            0.499885,
+            -0.500115
+          ],
+          "z": 0.04675
+        }
+      ],
+      "stable_pose_ids": [
+        0
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "VideoGameConsole",
+      "subset_group": "electronics",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1501",
+      "name": "mujoco_UGG_Bailey_Bow_Womens_Clogs_Black_7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_UGG_Bailey_Bow_Womens_Clogs_Black_7/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.005838,
+            -0.70694,
+            -0.706958,
+            -0.020295
+          ],
+          "z": 0.02975
+        },
+        {
+          "quat_wxyz": [
+            0.707071,
+            -0.008454,
+            -0.006752,
+            -0.70706
+          ],
+          "z": 0.03006
+        },
+        {
+          "quat_wxyz": [
+            0.471336,
+            -0.52822,
+            -0.411792,
+            0.573806
+          ],
+          "z": 0.03383
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1508",
+      "name": "core_cellphone_2163366f7c3a7a0e6c63b8b48495261a",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_2163366f7c3a7a0e6c63b8b48495261a/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499813,
+            -0.500011,
+            0.500183,
+            0.499994
+          ],
+          "z": 0.03702
+        },
+        {
+          "quat_wxyz": [
+            -0.518362,
+            0.480946,
+            0.481666,
+            0.517678
+          ],
+          "z": 0.03673
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1541",
+      "name": "sem_CellPhone_cae417bf3a81e663c6d475e0bba8d9c4",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CellPhone_cae417bf3a81e663c6d475e0bba8d9c4/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.003297,
+            -0.707036,
+            0.004579,
+            -0.707155
+          ],
+          "z": 0.04775
+        }
+      ],
+      "stable_pose_ids": [
+        1
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "CellPhone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1545",
+      "name": "core_cellphone_2098a0f7cef1e593f6c5597dd1efe723",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_2098a0f7cef1e593f6c5597dd1efe723/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707341,
+            1.7e-05,
+            -0.706872,
+            0.000105
+          ],
+          "z": 0.03445
+        },
+        {
+          "quat_wxyz": [
+            -0.499273,
+            0.500427,
+            0.500727,
+            0.499572
+          ],
+          "z": 0.03448
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1594",
+      "name": "sem_ToyFigure_7f691e0ea1e529a83a26deafa9169642",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_7f691e0ea1e529a83a26deafa9169642/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.538131,
+            0.448036,
+            -0.703191,
+            0.123293
+          ],
+          "z": 0.02293
+        },
+        {
+          "quat_wxyz": [
+            -0.590983,
+            -0.713473,
+            -0.370619,
+            -0.065855
+          ],
+          "z": 0.02879
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1596",
+      "name": "core_cellphone_2725909a09e1a7961df58f4da76e254b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_2725909a09e1a7961df58f4da76e254b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.499939,
+            -0.499869,
+            0.500062,
+            0.50013
+          ],
+          "z": 0.03908
+        },
+        {
+          "quat_wxyz": [
+            0.707074,
+            0.000503,
+            -0.707139,
+            -0.0005
+          ],
+          "z": 0.039
+        }
+      ],
+      "stable_pose_ids": [
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1650",
+      "name": "mujoco_3M_Vinyl_Tape_Green_1_x_36_yd",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_3M_Vinyl_Tape_Green_1_x_36_yd/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.705768,
+            0.707268,
+            0.028805,
+            0.028865
+          ],
+          "z": 0.03501
+        },
+        {
+          "quat_wxyz": [
+            0.708836,
+            0.007616,
+            -0.705291,
+            -0.007626
+          ],
+          "z": 0.03514
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn1754",
+      "name": "sem_FoodItem_b2770011448264d330334efc12f98ae8",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_b2770011448264d330334efc12f98ae8/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000357,
+            0.70687,
+            -0.000358,
+            0.707343
+          ],
+          "z": 0.02845
+        },
+        {
+          "quat_wxyz": [
+            0.000301,
+            9e-06,
+            -1.0,
+            0.000829
+          ],
+          "z": 0.0411
+        },
+        {
+          "quat_wxyz": [
+            0.500266,
+            0.499919,
+            0.499733,
+            -0.500081
+          ],
+          "z": 0.02845
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1767",
+      "name": "core_jar_c369c35d54a88e56fe572c9a3e59d718",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_c369c35d54a88e56fe572c9a3e59d718/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.509646,
+            -0.544317,
+            0.155109,
+            0.648013
+          ],
+          "z": 0.02413
+        },
+        {
+          "quat_wxyz": [
+            -0.16992,
+            0.687703,
+            -0.700647,
+            0.085353
+          ],
+          "z": 0.02413
+        },
+        {
+          "quat_wxyz": [
+            0.500785,
+            -0.499131,
+            -0.500081,
+            0.500002
+          ],
+          "z": 0.02757
+        },
+        {
+          "quat_wxyz": [
+            -0.008857,
+            -0.054894,
+            -0.180397,
+            0.982021
+          ],
+          "z": 0.02413
+        },
+        {
+          "quat_wxyz": [
+            0.134303,
+            -0.654586,
+            0.121011,
+            -0.734055
+          ],
+          "z": 0.02413
+        },
+        {
+          "quat_wxyz": [
+            -0.64793,
+            -0.155156,
+            0.544383,
+            -0.509668
+          ],
+          "z": 0.02414
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1809",
+      "name": "sem_Bottle_d74bc917899133e080c257afea181fa2",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Bottle_d74bc917899133e080c257afea181fa2/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707107,
+            5.2e-05,
+            -5.2e-05,
+            0.707107
+          ],
+          "z": 0.06964
+        },
+        {
+          "quat_wxyz": [
+            -4.4e-05,
+            -1.0,
+            -0.0,
+            -9.1e-05
+          ],
+          "z": 0.06976
+        }
+      ],
+      "stable_pose_ids": [
+        4,
+        8
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1856",
+      "name": "sem_ToyFigure_21272fcb242e4e85a4312dac0c0f355c",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_21272fcb242e4e85a4312dac0c0f355c/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -1.0,
+            2e-05,
+            4.2e-05,
+            -0.0
+          ],
+          "z": 0.0323
+        },
+        {
+          "quat_wxyz": [
+            -0.001159,
+            -0.999999,
+            1e-06,
+            -2e-05
+          ],
+          "z": 0.03225
+        },
+        {
+          "quat_wxyz": [
+            0.477667,
+            -0.520369,
+            0.521202,
+            0.478956
+          ],
+          "z": 0.02443
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        3,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1860",
+      "name": "core_bottle_2d1aa4e124c0dd5bf937e5c6aa3f9597",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_2d1aa4e124c0dd5bf937e5c6aa3f9597/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.70686,
+            0.707354,
+            0.00013,
+            -0.000139
+          ],
+          "z": 0.07237
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn1874",
+      "name": "core_bottle_46910c75d17ef8554c6e2707eea5c15e",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_46910c75d17ef8554c6e2707eea5c15e/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707976,
+            0.706236,
+            -0.000208,
+            0.000208
+          ],
+          "z": 0.06692
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn1911",
+      "name": "sem_Vase_ce62f6b7f908d9ef6961599e2ff7c5d4",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Vase_ce62f6b7f908d9ef6961599e2ff7c5d4/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.403583,
+            0.250409,
+            -0.746641,
+            0.465771
+          ],
+          "z": 0.02422
+        },
+        {
+          "quat_wxyz": [
+            0.614025,
+            0.789267,
+            -0.003035,
+            0.004621
+          ],
+          "z": 0.02434
+        },
+        {
+          "quat_wxyz": [
+            0.375474,
+            0.062124,
+            -0.785965,
+            -0.487257
+          ],
+          "z": 0.02432
+        },
+        {
+          "quat_wxyz": [
+            0.433687,
+            0.557704,
+            0.558504,
+            -0.43469
+          ],
+          "z": 0.02434
+        },
+        {
+          "quat_wxyz": [
+            0.386873,
+            -0.591567,
+            -0.520695,
+            0.478804
+          ],
+          "z": 0.02429
+        },
+        {
+          "quat_wxyz": [
+            -0.000277,
+            1e-06,
+            -1.0,
+            -0.000127
+          ],
+          "z": 0.03372
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Vase",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn1913",
+      "name": "core_cellphone_237b8445c70b1749ce2eca356a0e3474",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_cellphone_237b8445c70b1749ce2eca356a0e3474/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707159,
+            -9e-06,
+            -0.707054,
+            9e-06
+          ],
+          "z": 0.04531
+        },
+        {
+          "quat_wxyz": [
+            0.707116,
+            6e-06,
+            0.707098,
+            6e-06
+          ],
+          "z": 0.04531
+        }
+      ],
+      "stable_pose_ids": [
+        3,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "cellphone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn1977",
+      "name": "sem_TissueBox_ffb4e07d613b6a62bbfa57fc7493b378",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_TissueBox_ffb4e07d613b6a62bbfa57fc7493b378/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.000568,
+            -0.00226,
+            -0.706193,
+            0.708016
+          ],
+          "z": 0.05105
+        },
+        {
+          "quat_wxyz": [
+            -0.353004,
+            -0.353019,
+            -0.612722,
+            -0.612648
+          ],
+          "z": 0.05125
+        },
+        {
+          "quat_wxyz": [
+            0.707057,
+            -4e-06,
+            0.707157,
+            -1.5e-05
+          ],
+          "z": 0.0867
+        },
+        {
+          "quat_wxyz": [
+            0.499958,
+            0.500029,
+            -0.500042,
+            0.499971
+          ],
+          "z": 0.0867
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "TissueBox",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn2045",
+      "name": "ddg_ycb_072_c_toy_airplane",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/ddg_ycb_072_c_toy_airplane/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707107,
+            1.4e-05,
+            -0.0,
+            -0.707107
+          ],
+          "z": 0.06791
+        },
+        {
+          "quat_wxyz": [
+            0.000361,
+            0.0,
+            -1.0,
+            -0.000694
+          ],
+          "z": 0.06791
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "ddg",
+      "category": "ddg",
+      "subset_group": "toys_figures",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2063",
+      "name": "core_mug_9880097f723c98a9bd8c6965c4665b41",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_9880097f723c98a9bd8c6965c4665b41/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500031,
+            -0.499969,
+            0.499938,
+            0.500062
+          ],
+          "z": 0.02796
+        },
+        {
+          "quat_wxyz": [
+            0.000292,
+            0.697263,
+            -0.000281,
+            -0.716815
+          ],
+          "z": 0.02625
+        },
+        {
+          "quat_wxyz": [
+            -0.465442,
+            0.429534,
+            0.277269,
+            0.722486
+          ],
+          "z": 0.02343
+        },
+        {
+          "quat_wxyz": [
+            0.492853,
+            -0.506642,
+            -0.507055,
+            -0.49326
+          ],
+          "z": 0.02659
+        },
+        {
+          "quat_wxyz": [
+            -0.742802,
+            0.239673,
+            0.340984,
+            0.523959
+          ],
+          "z": 0.02242
+        },
+        {
+          "quat_wxyz": [
+            0.432839,
+            -0.457615,
+            0.7269,
+            0.273596
+          ],
+          "z": 0.02936
+        },
+        {
+          "quat_wxyz": [
+            -0.257273,
+            -0.742346,
+            0.460353,
+            -0.413289
+          ],
+          "z": 0.02968
+        },
+        {
+          "quat_wxyz": [
+            -0.01392,
+            1e-06,
+            -0.999903,
+            -0.000414
+          ],
+          "z": 0.03268
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn2075",
+      "name": "core_bottle_9012b03ddb6d9a3dfbe67b89c7bdca4f",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_9012b03ddb6d9a3dfbe67b89c7bdca4f/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707107,
+            0.707107,
+            0.0,
+            -0.0
+          ],
+          "z": 0.07578
+        }
+      ],
+      "stable_pose_ids": [
+        1
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2079",
+      "name": "core_jar_b5f802103edd92d38c6cecb99943f941",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_b5f802103edd92d38c6cecb99943f941/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            4.9e-05,
+            4.9e-05,
+            -0.707156,
+            0.707057
+          ],
+          "z": 0.06472
+        },
+        {
+          "quat_wxyz": [
+            0.707069,
+            0.707144,
+            0.000252,
+            -0.000256
+          ],
+          "z": 0.06458
+        }
+      ],
+      "stable_pose_ids": [
+        3,
+        7
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn2082",
+      "name": "core_bottle_883ace957dbb32e7846564a8a219239b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_883ace957dbb32e7846564a8a219239b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -6e-06,
+            6e-06,
+            -0.707108,
+            -0.707106
+          ],
+          "z": 0.0735
+        }
+      ],
+      "stable_pose_ids": [
+        4
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2109",
+      "name": "sem_CellPhone_24c665b954ccb8c26e4f3fb3ce0feb39",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CellPhone_24c665b954ccb8c26e4f3fb3ce0feb39/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707486,
+            -7.9e-05,
+            -0.706727,
+            7.9e-05
+          ],
+          "z": 0.05142
+        },
+        {
+          "quat_wxyz": [
+            0.500328,
+            0.499782,
+            0.499669,
+            -0.50022
+          ],
+          "z": 0.05143
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "CellPhone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2124",
+      "name": "core_bottle_15787789482f045d8add95bf56d3d2fa",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_15787789482f045d8add95bf56d3d2fa/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500156,
+            -0.499818,
+            0.500068,
+            0.499958
+          ],
+          "z": 0.07083
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2133",
+      "name": "sem_Dog_b03a3694d83c03c3edec1057e3d29143",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Dog_b03a3694d83c03c3edec1057e3d29143/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            5e-06,
+            -2e-06,
+            -0.005928,
+            -0.999982
+          ],
+          "z": 0.02323
+        },
+        {
+          "quat_wxyz": [
+            0.840355,
+            0.542037,
+            0.000402,
+            -0.00032
+          ],
+          "z": 0.03335
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Dog",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2153",
+      "name": "core_bottle_40e5d2c6e9e9cbbf5cafd3b1501bc74",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_40e5d2c6e9e9cbbf5cafd3b1501bc74/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707056,
+            -0.707158,
+            -2.4e-05,
+            2.3e-05
+          ],
+          "z": 0.07155
+        }
+      ],
+      "stable_pose_ids": [
+        5
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2166",
+      "name": "core_bottle_c82bbd1b1a929c7ce8ed8cf0a077ddf7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_c82bbd1b1a929c7ce8ed8cf0a077ddf7/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            3.6e-05,
+            -3.6e-05,
+            0.707053,
+            0.707161
+          ],
+          "z": 0.0304
+        },
+        {
+          "quat_wxyz": [
+            -0.572051,
+            -0.109471,
+            -0.798367,
+            -0.15292
+          ],
+          "z": 0.02305
+        },
+        {
+          "quat_wxyz": [
+            0.025202,
+            0.796368,
+            -0.517968,
+            -0.311242
+          ],
+          "z": 0.0239
+        },
+        {
+          "quat_wxyz": [
+            -0.30946,
+            -0.61591,
+            0.724418,
+            -0.010432
+          ],
+          "z": 0.02625
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn2172",
+      "name": "core_can_baaa4b9538caa7f06e20028ed3cb196e",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_can_baaa4b9538caa7f06e20028ed3cb196e/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500061,
+            -0.499939,
+            -0.499984,
+            0.500016
+          ],
+          "z": 0.07134
+        },
+        {
+          "quat_wxyz": [
+            -0.707106,
+            -0.707108,
+            -4e-06,
+            4e-06
+          ],
+          "z": 0.07149
+        }
+      ],
+      "stable_pose_ids": [
+        6,
+        7
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "can",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2203",
+      "name": "sem_USBStick_27721f92f4f94ae2c5243a0ab191990d",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_USBStick_27721f92f4f94ae2c5243a0ab191990d/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707367,
+            0.00065,
+            -0.706845,
+            -0.000656
+          ],
+          "z": 0.03216
+        },
+        {
+          "quat_wxyz": [
+            0.000252,
+            -0.706769,
+            -0.000248,
+            0.707444
+          ],
+          "z": 0.03223
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "USBStick",
+      "subset_group": "electronics",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2208",
+      "name": "mujoco_Epson_UltraChrome_T0543_Ink_Cartridge_Magenta_1pack",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_Epson_UltraChrome_T0543_Ink_Cartridge_Magenta_1pack/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707134,
+            -0.004314,
+            0.003229,
+            -0.707059
+          ],
+          "z": 0.05635
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2244",
+      "name": "mujoco_Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.498896,
+            -0.502748,
+            -0.492642,
+            0.505619
+          ],
+          "z": 0.03689
+        },
+        {
+          "quat_wxyz": [
+            0.010456,
+            0.999945,
+            3.5e-05,
+            -0.000477
+          ],
+          "z": 0.06791
+        },
+        {
+          "quat_wxyz": [
+            0.707104,
+            -0.001957,
+            -0.00106,
+            0.707106
+          ],
+          "z": 0.06793
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2259",
+      "name": "sem_FoodItem_7399e4d3650fc50672d6ad830f69ef93",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_FoodItem_7399e4d3650fc50672d6ad830f69ef93/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500178,
+            0.49982,
+            -0.500481,
+            -0.499521
+          ],
+          "z": 0.0585
+        },
+        {
+          "quat_wxyz": [
+            -0.499696,
+            0.500304,
+            -0.499945,
+            0.500055
+          ],
+          "z": 0.05852
+        }
+      ],
+      "stable_pose_ids": [
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "FoodItem",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2265",
+      "name": "core_bottle_347f9f4a04cc00841fba588fa05a3c38",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_347f9f4a04cc00841fba588fa05a3c38/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            1.6e-05,
+            -1.6e-05,
+            0.707366,
+            0.706847
+          ],
+          "z": 0.06517
+        }
+      ],
+      "stable_pose_ids": [
+        6
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2269",
+      "name": "core_bottle_7280a6655ec867d67b79156a61ad4c01",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_7280a6655ec867d67b79156a61ad4c01/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.706997,
+            0.707216,
+            -0.000328,
+            0.000326
+          ],
+          "z": 0.07289
+        }
+      ],
+      "stable_pose_ids": [
+        5
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2294",
+      "name": "core_bottle_d74bc917899133e080c257afea181fa2",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_d74bc917899133e080c257afea181fa2/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.5,
+            0.5,
+            -0.50001,
+            -0.49999
+          ],
+          "z": 0.06964
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2320",
+      "name": "sem_Book_5e90bf1bb411069c115aef9ae267d6b7",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_5e90bf1bb411069c115aef9ae267d6b7/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.000163,
+            -0.707107,
+            -0.707107,
+            -0.000163
+          ],
+          "z": 0.06412
+        },
+        {
+          "quat_wxyz": [
+            -0.707207,
+            -3.7e-05,
+            -0.707006,
+            -3.7e-05
+          ],
+          "z": 0.04741
+        },
+        {
+          "quat_wxyz": [
+            0.707107,
+            0.0,
+            -0.707107,
+            -0.0
+          ],
+          "z": 0.0474
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2340",
+      "name": "core_mug_1ea9ea99ac8ed233bf355ac8109b9988",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_1ea9ea99ac8ed233bf355ac8109b9988/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.633406,
+            -0.317928,
+            -0.316327,
+            -0.630599
+          ],
+          "z": 0.02306
+        },
+        {
+          "quat_wxyz": [
+            -0.626833,
+            -0.323317,
+            -0.325409,
+            0.629805
+          ],
+          "z": 0.02327
+        },
+        {
+          "quat_wxyz": [
+            -0.000724,
+            0.707107,
+            0.707102,
+            -0.002644
+          ],
+          "z": 0.03729
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn2392",
+      "name": "sem_CellPhone_ae86fa976ddb0f923bb35aa9d5fb636b",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_CellPhone_ae86fa976ddb0f923bb35aa9d5fb636b/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.50101,
+            0.497417,
+            0.498986,
+            -0.502572
+          ],
+          "z": 0.02955
+        },
+        {
+          "quat_wxyz": [
+            0.50012,
+            0.500243,
+            -0.499875,
+            0.499762
+          ],
+          "z": 0.03
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "CellPhone",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2421",
+      "name": "sem_Bottle_d2e7e725aa6b39f0d333084c1357713e",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Bottle_d2e7e725aa6b39f0d333084c1357713e/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707106,
+            0.000158,
+            -0.000226,
+            -0.707107
+          ],
+          "z": 0.07615
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2431",
+      "name": "sem_Bottle_3f91158956ad7db0322747720d7d37e8",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Bottle_3f91158956ad7db0322747720d7d37e8/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.0,
+            -9.1e-05,
+            -0.000141,
+            1.0
+          ],
+          "z": 0.07625
+        }
+      ],
+      "stable_pose_ids": [
+        7
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2458",
+      "name": "core_mug_1038e4eac0e18dcce02ae6d2a21d494a",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_1038e4eac0e18dcce02ae6d2a21d494a/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.326569,
+            -0.516298,
+            0.2231,
+            0.759615
+          ],
+          "z": 0.04697
+        },
+        {
+          "quat_wxyz": [
+            -0.766718,
+            -0.225126,
+            0.486681,
+            -0.352993
+          ],
+          "z": 0.04598
+        },
+        {
+          "quat_wxyz": [
+            -0.707014,
+            -0.706505,
+            0.022064,
+            0.022255
+          ],
+          "z": 0.06258
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn2467",
+      "name": "core_bottle_b95559b4f2146b6a823177feb9bf5114",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_b95559b4f2146b6a823177feb9bf5114/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.500088,
+            -0.499912,
+            -0.49994,
+            -0.50006
+          ],
+          "z": 0.07004
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2487",
+      "name": "ddg_gd_tetra_pak_poisson_020",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/ddg_gd_tetra_pak_poisson_020/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.707103,
+            0.000314,
+            -0.000206,
+            -0.707111
+          ],
+          "z": 0.06293
+        },
+        {
+          "quat_wxyz": [
+            0.71204,
+            -0.000753,
+            0.702138,
+            -0.000893
+          ],
+          "z": 0.04179
+        },
+        {
+          "quat_wxyz": [
+            -3.7e-05,
+            0.707134,
+            -0.000226,
+            0.70708
+          ],
+          "z": 0.04236
+        },
+        {
+          "quat_wxyz": [
+            -0.000717,
+            0.7071,
+            0.707113,
+            0.000238
+          ],
+          "z": 0.06293
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "ddg",
+      "category": "ddg",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2516",
+      "name": "ddg_gd_jar_poisson_009",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/ddg_gd_jar_poisson_009/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000211,
+            -2.3e-05,
+            0.706993,
+            0.70722
+          ],
+          "z": 0.02834
+        },
+        {
+          "quat_wxyz": [
+            -0.000563,
+            -0.000577,
+            -0.706911,
+            0.707302
+          ],
+          "z": 0.0283
+        },
+        {
+          "quat_wxyz": [
+            -0.000286,
+            0.707136,
+            -0.707078,
+            -0.000442
+          ],
+          "z": 0.0296
+        },
+        {
+          "quat_wxyz": [
+            0.576383,
+            0.697289,
+            -0.119396,
+            -0.409042
+          ],
+          "z": 0.02827
+        },
+        {
+          "quat_wxyz": [
+            0.500123,
+            -0.500531,
+            0.499874,
+            0.499472
+          ],
+          "z": 0.02833
+        },
+        {
+          "quat_wxyz": [
+            0.572084,
+            -0.112916,
+            -0.698583,
+            -0.41467
+          ],
+          "z": 0.02823
+        },
+        {
+          "quat_wxyz": [
+            0.697399,
+            -0.576796,
+            0.409676,
+            -0.114484
+          ],
+          "z": 0.02824
+        },
+        {
+          "quat_wxyz": [
+            -0.500044,
+            0.499994,
+            0.499953,
+            0.500008
+          ],
+          "z": 0.02834
+        },
+        {
+          "quat_wxyz": [
+            -0.681388,
+            0.345483,
+            0.617708,
+            0.186517
+          ],
+          "z": 0.02841
+        },
+        {
+          "quat_wxyz": [
+            -9.2e-05,
+            -0.000283,
+            0.00023,
+            -1.0
+          ],
+          "z": 0.0296
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "ddg",
+      "category": "ddg",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn2584",
+      "name": "core_mug_f99e19b8c4a729353deb88581ea8417a",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_mug_f99e19b8c4a729353deb88581ea8417a/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000293,
+            0.483781,
+            5e-06,
+            0.875189
+          ],
+          "z": 0.05384
+        },
+        {
+          "quat_wxyz": [
+            -0.284215,
+            -0.284165,
+            -0.647483,
+            -0.647486
+          ],
+          "z": 0.06006
+        },
+        {
+          "quat_wxyz": [
+            0.499928,
+            -0.500072,
+            -0.49996,
+            0.50004
+          ],
+          "z": 0.06005
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "mug",
+      "subset_group": "cups_bowls_tableware",
+      "geometry_class": "compact"
+    },
+    {
+      "id": "dgn2587",
+      "name": "core_bottle_4ec31503deb053636c19a70b7478f722",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_4ec31503deb053636c19a70b7478f722/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.00023,
+            -0.000215,
+            -0.707438,
+            0.706775
+          ],
+          "z": 0.04459
+        },
+        {
+          "quat_wxyz": [
+            0.49991,
+            0.500091,
+            0.500142,
+            0.499858
+          ],
+          "z": 0.04459
+        }
+      ],
+      "stable_pose_ids": [
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2624",
+      "name": "core_bottle_6b810dbc89542fd8a531220b48579115",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_6b810dbc89542fd8a531220b48579115/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.009672,
+            0.009713,
+            0.712494,
+            0.701545
+          ],
+          "z": 0.07515
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2665",
+      "name": "sem_Book_7f81a942c7f8fdb242ca7cc070f21ed3",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_7f81a942c7f8fdb242ca7cc070f21ed3/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500005,
+            0.499995,
+            0.499995,
+            -0.500005
+          ],
+          "z": 0.0469
+        }
+      ],
+      "stable_pose_ids": [
+        2
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2686",
+      "name": "sem_Book_6ad85ddb5a110664e632c30f54a9aa37",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Book_6ad85ddb5a110664e632c30f54a9aa37/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500114,
+            0.499886,
+            0.500013,
+            0.499987
+          ],
+          "z": 0.06119
+        },
+        {
+          "quat_wxyz": [
+            -0.707107,
+            0.707107,
+            -0.0,
+            -0.0
+          ],
+          "z": 0.06061
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Book",
+      "subset_group": "boxes_books_packages",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2696",
+      "name": "sem_Telephone_6909da0ff58823615a82137b384b94e",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Telephone_6909da0ff58823615a82137b384b94e/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.015066,
+            -0.673665,
+            -0.014998,
+            0.738731
+          ],
+          "z": 0.03776
+        },
+        {
+          "quat_wxyz": [
+            -0.63258,
+            0.567928,
+            -0.351864,
+            0.39178
+          ],
+          "z": 0.02818
+        }
+      ],
+      "stable_pose_ids": [
+        1,
+        2
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Telephone",
+      "subset_group": "electronics",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2737",
+      "name": "sem_USBStick_bd57a7d69b159b51fd1b668c95727d0",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_USBStick_bd57a7d69b159b51fd1b668c95727d0/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500612,
+            0.499893,
+            -0.499237,
+            0.500257
+          ],
+          "z": 0.02055
+        }
+      ],
+      "stable_pose_ids": [
+        1
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "USBStick",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2755",
+      "name": "sem_Hammer_94dbb6874c576ee428bcb63ced82086c",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Hammer_94dbb6874c576ee428bcb63ced82086c/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.000817,
+            -0.999444,
+            -0.000141,
+            0.033326
+          ],
+          "z": 0.08033
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "Hammer",
+      "subset_group": "other_irregular",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2825",
+      "name": "sem_ToyFigure_5a61d69e2f2f8be8732b69095a1ced0e",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_ToyFigure_5a61d69e2f2f8be8732b69095a1ced0e/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.073604,
+            -0.621638,
+            0.094485,
+            0.774094
+          ],
+          "z": 0.04232
+        }
+      ],
+      "stable_pose_ids": [
+        3
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "sem",
+      "category": "ToyFigure",
+      "subset_group": "toys_figures",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2838",
+      "name": "sem_USBStick_c2bdb22813683d8efd53700213e7632d",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_USBStick_c2bdb22813683d8efd53700213e7632d/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.500092,
+            -0.499893,
+            -0.499374,
+            0.50064
+          ],
+          "z": 0.03107
+        },
+        {
+          "quat_wxyz": [
+            -0.369967,
+            -0.370422,
+            0.602098,
+            0.602818
+          ],
+          "z": 0.03108
+        }
+      ],
+      "stable_pose_ids": [
+        2,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "USBStick",
+      "subset_group": "electronics",
+      "geometry_class": "thin_flat"
+    },
+    {
+      "id": "dgn2898",
+      "name": "core_bottle_ea200708a0779090eab2bd7322386ffd",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_ea200708a0779090eab2bd7322386ffd/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.451213,
+            0.451662,
+            0.544498,
+            -0.543995
+          ],
+          "z": 0.03882
+        },
+        {
+          "quat_wxyz": [
+            0.546896,
+            -0.546888,
+            -0.448312,
+            -0.448147
+          ],
+          "z": 0.03845
+        },
+        {
+          "quat_wxyz": [
+            -0.707057,
+            -0.5004,
+            0.499671,
+            -0.000501
+          ],
+          "z": 0.058
+        },
+        {
+          "quat_wxyz": [
+            0.500112,
+            0.707345,
+            0.00053,
+            -0.49955
+          ],
+          "z": 0.05799
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "irregular_anisotropic"
+    },
+    {
+      "id": "dgn2901",
+      "name": "mujoco_Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/mujoco_Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.419923,
+            0.485611,
+            -0.52575,
+            0.558062
+          ],
+          "z": 0.03365
+        },
+        {
+          "quat_wxyz": [
+            -0.659365,
+            -0.328569,
+            -0.539,
+            0.408362
+          ],
+          "z": 0.03832
+        },
+        {
+          "quat_wxyz": [
+            -0.213082,
+            -0.77763,
+            0.366969,
+            -0.46392
+          ],
+          "z": 0.02809
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        3
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "mujoco",
+      "category": "mujoco",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2906",
+      "name": "core_jar_7e4eb671672af422276206fae5d3c473",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_jar_7e4eb671672af422276206fae5d3c473/object.usd",
+      "scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -0.505833,
+            -0.431409,
+            0.70995,
+            -0.232359
+          ],
+          "z": 0.01902
+        },
+        {
+          "quat_wxyz": [
+            0.0001,
+            -8.4e-05,
+            0.70764,
+            0.706573
+          ],
+          "z": 0.0385
+        },
+        {
+          "quat_wxyz": [
+            -0.617635,
+            -0.417457,
+            -0.368185,
+            0.555605
+          ],
+          "z": 0.01902
+        },
+        {
+          "quat_wxyz": [
+            0.499989,
+            -0.500011,
+            -0.500011,
+            0.499989
+          ],
+          "z": 0.03853
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "core",
+      "category": "jar",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn2928",
+      "name": "ddg_gd_jar_poisson_024",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/ddg_gd_jar_poisson_024/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            -6.2e-05,
+            4e-06,
+            1.0,
+            0.000202
+          ],
+          "z": 0.06397
+        },
+        {
+          "quat_wxyz": [
+            -0.501069,
+            -0.706605,
+            0.001602,
+            -0.499636
+          ],
+          "z": 0.03431
+        },
+        {
+          "quat_wxyz": [
+            -0.000494,
+            0.500333,
+            -0.501128,
+            -0.706071
+          ],
+          "z": 0.03375
+        },
+        {
+          "quat_wxyz": [
+            -0.999999,
+            0.001239,
+            -1.4e-05,
+            1.8e-05
+          ],
+          "z": 0.06394
+        },
+        {
+          "quat_wxyz": [
+            -0.709521,
+            0.499389,
+            -0.497179,
+            0.001505
+          ],
+          "z": 0.03471
+        },
+        {
+          "quat_wxyz": [
+            -0.500115,
+            0.707024,
+            -0.000353,
+            0.500001
+          ],
+          "z": 0.03432
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "ddg",
+      "category": "ddg",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    },
+    {
+      "id": "dgn2929",
+      "name": "core_bottle_2927d6c8438f6e24fe6460d8d9bd16c6",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/core_bottle_2927d6c8438f6e24fe6460d8d9bd16c6/object.usd",
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.703935,
+            0.710209,
+            0.006161,
+            -0.006386
+          ],
+          "z": 0.07308
+        }
+      ],
+      "stable_pose_ids": [
+        4
+      ],
+      "single_pose_only": true,
+      "split": "train",
+      "source": "core",
+      "category": "bottle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "elongated_rod"
+    },
+    {
+      "id": "dgn2943",
+      "name": "sem_Candle_89906b8bba22c83d80fa98b5eeb7036c",
+      "usd_path": "assets/usd/rigid_objects/DGN_5k/sem_Candle_89906b8bba22c83d80fa98b5eeb7036c/object.usd",
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "mass_kg": 0.1,
+      "mass_levels_kg": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "stable_poses": [
+        {
+          "quat_wxyz": [
+            0.707107,
+            2e-06,
+            0.0,
+            0.707107
+          ],
+          "z": 0.08031
+        },
+        {
+          "quat_wxyz": [
+            -0.59733,
+            -0.729444,
+            0.207073,
+            0.261206
+          ],
+          "z": 0.04158
+        }
+      ],
+      "stable_pose_ids": [
+        0,
+        8
+      ],
+      "single_pose_only": false,
+      "split": "train",
+      "source": "sem",
+      "category": "Candle",
+      "subset_group": "bottles_jars_cans",
+      "geometry_class": "boxlike_moderate"
+    }
+  ]
+}

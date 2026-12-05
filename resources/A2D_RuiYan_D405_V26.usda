@@ -1,0 +1,59 @@
+#usda 1.0
+(
+    defaultPrim = "A2D_RuiYan_D405"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "A2D_RuiYan_D405" (
+    prepend references = @../assets/usd/robots/A2D_RuiYan_D405_Fixed/A2D_RuiYan_D405_Fixed.usd@</A2D_RuiYan_D405>
+)
+{
+    def Material "V26FingertipPhysicsMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 1
+        float physics:restitution = 0
+        float physics:staticFriction = 1
+        float physxMaterial:compliantContactDamping = 15
+        float physxMaterial:compliantContactStiffness = 5000
+        token physxMaterial:frictionCombineMode = "max"
+    }
+
+    over "hand2_link_1_3"
+    {
+        over "collisions"
+        {
+            rel material:binding:physics = </A2D_RuiYan_D405/V26FingertipPhysicsMaterial>
+        }
+    }
+    over "hand2_link_2_2"
+    {
+        over "collisions"
+        {
+            rel material:binding:physics = </A2D_RuiYan_D405/V26FingertipPhysicsMaterial>
+        }
+    }
+    over "hand2_link_3_2"
+    {
+        over "collisions"
+        {
+            rel material:binding:physics = </A2D_RuiYan_D405/V26FingertipPhysicsMaterial>
+        }
+    }
+    over "hand2_link_4_2"
+    {
+        over "collisions"
+        {
+            rel material:binding:physics = </A2D_RuiYan_D405/V26FingertipPhysicsMaterial>
+        }
+    }
+    over "hand2_link_5_2"
+    {
+        over "collisions"
+        {
+            rel material:binding:physics = </A2D_RuiYan_D405/V26FingertipPhysicsMaterial>
+        }
+    }
+}

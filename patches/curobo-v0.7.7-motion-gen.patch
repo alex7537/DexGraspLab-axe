@@ -1,0 +1,47 @@
+diff --git a/src/curobo/wrap/reacher/motion_gen.py b/src/curobo/wrap/reacher/motion_gen.py
+index c2b3d97..f069d0c 100644
+--- a/src/curobo/wrap/reacher/motion_gen.py
++++ b/src/curobo/wrap/reacher/motion_gen.py
+@@ -1240,9 +1240,28 @@ class MotionGenResult:
+             self.cspace_error, source_result.cspace_error, idx
+         )
+ 
+-        self.goalset_index = self._check_none_and_copy_idx(
+-            self.goalset_index, source_result.goalset_index, idx
+-        )
++        # A batch retry can return goalset_index either per trajectory step
++        # ([batch, horizon]) or once per query ([batch]).  Both represent the
++        # same selected goal, but the generic copy helper cannot broadcast the
++        # latter into the former.
++        if self.goalset_index is None:
++            if source_result.goalset_index is not None:
++                self.goalset_index = source_result.goalset_index.clone()
++        elif source_result.goalset_index is not None:
++            current_goalset = self.goalset_index
++            source_goalset = source_result.goalset_index
++            if current_goalset.ndim == source_goalset.ndim:
++                current_goalset[idx] = source_goalset[idx]
++            elif current_goalset.ndim == 2 and source_goalset.ndim == 1:
++                current_goalset[idx] = source_goalset[idx].unsqueeze(-1)
++            elif current_goalset.ndim == 1 and source_goalset.ndim == 2:
++                current_goalset[idx] = source_goalset[idx, -1]
++            else:
++                raise RuntimeError(
++                    "Unsupported goalset_index shapes while merging MotionGen "
++                    f"batch attempts: current={tuple(current_goalset.shape)}, "
++                    f"source={tuple(source_goalset.shape)}"
++                )
+         # NOTE: graph plan will have different shape based on success.
+         # self.graph_plan = self._check_none_and_copy_idx(
+         #    self.graph_plan, source_result.graph_plan, idx
+@@ -3152,8 +3171,8 @@ class MotionGen(MotionGenConfig):
+             if not valid_query:
+                 result = MotionGenResult(
+                     success=torch.as_tensor(
+-                        [False for _ in solve_state.batch_size],
+-                        device=self.motion_gen.tensor_args.device,
++                        [False for _ in range(int(solve_state.batch_size))],
++                        device=self.tensor_args.device,
+                     ),
+                     valid_query=valid_query,
+                     status="Invalid Hold Partial Pose",

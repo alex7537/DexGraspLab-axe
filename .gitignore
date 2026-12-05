@@ -1,0 +1,64 @@
+# Python and native build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.so
+
+# Local tools and settings
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.aws/
+.codex/
+.claude/
+.cursor/
+.env
+.env.*
+
+# Local history and old experiments
+/.local/
+/a2d_infer/
+/paper_artifacts/
+/docs/archive/
+/docs/experiments/
+/docs/images/
+/a2d_grasp_v3_tanh/
+
+# Assets, recordings and generated output
+/assets/
+/data/
+/logs/
+/outputs/
+/output/
+/videos/
+/wandb/
+/runs/
+/recordings/
+/temp/
+*.log
+*.tmp
+*.zip
+*.tgz
+*.tar.gz
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.etli
+
+# Keep only the retained checkpoint and the small USD overlay
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+!models/v30/checkpoints/agent_5000.pt
+*.usd
+*.usda
+*.usdc
+*.usdz
+!resources/A2D_RuiYan_D405_V26.usda

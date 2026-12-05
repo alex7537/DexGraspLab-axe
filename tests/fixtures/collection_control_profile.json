@@ -1,0 +1,37 @@
+{
+  "execution": {
+    "pregrasp_backoff_m": 0.1,
+    "grasp_approach_extra_m": 0.0,
+    "lift_offset_m": 0.1,
+    "lift_max_joint_delta_rad": 0.08,
+    "lift_wrist_pos_tol_m": 0.04,
+    "max_joint_delta_rad": 10.0,
+    "thumb_preshape_steps": 12,
+    "thumb_preshape_repeat_steps": 1,
+    "finger_close_extra_rad": 0.18,
+    "thumb_flex_close_extra_rad": 0.03
+  },
+  "hand": {
+    "guarded_main_close_step_rad": 0.048,
+    "guarded_main_close_repeat_steps": 2,
+    "guarded_side_close_step_rad": 0.04,
+    "guarded_side_close_repeat_steps": 2,
+    "guarded_close_progress_eps_rad": 3.75e-05,
+    "guarded_close_max_rounds": 140,
+    "guarded_close_stall_rounds": 2,
+    "guarded_thumb_close_stall_rounds": 4,
+    "guarded_thumb_settle_steps": 2,
+    "guarded_main_settle_steps": 3,
+    "guarded_final_settle_steps": 3,
+    "guarded_post_lock_error_eps_rad": 0.04363323129985824,
+    "guarded_post_lock_progress_eps_rad": 0.0005,
+    "guarded_post_lock_stall_rounds": 6,
+    "guarded_post_lock_max_rounds": 15,
+    "thumb_flex_close_extra_rad": 0.03
+  },
+  "squeeze_rounds": 3,
+  "squeeze_steps": 13,
+  "squeeze_repeat_steps": 2,
+  "finger_squeeze_step_rad": 0.025,
+  "thumb_flex_squeeze_step_rad": 0.02
+}

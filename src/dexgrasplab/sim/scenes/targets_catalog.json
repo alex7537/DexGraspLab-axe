@@ -1,0 +1,86 @@
+{
+  "catalog_version": 1,
+  "base_dir": "assets/usd/rigid_objects",
+  "default": {
+    "scale": [1.6, 1.6, 1.6],
+    "z_offset": 0.78,
+    "enabled": true
+  },
+  "targets": [
+    {
+      "id": "001",
+      "name": "A10V1",
+      "usd_path": "assets/usd/rigid_objects/A10V1/usd/A10.usd"
+    },
+    {
+      "id": "002",
+      "name": "A18V2",
+      "usd_path": "assets/usd/rigid_objects/A18V2/usd/A18V2const.usd"
+    },
+    {
+      "id": "003",
+      "name": "A38V1",
+      "usd_path": "assets/usd/rigid_objects/A38V1/usd/A38V1const.usd"
+    },
+    {
+      "id": "004",
+      "name": "A4V1",
+      "usd_path": "assets/usd/rigid_objects/A4V1/usd/A4V1const.usd"
+    },
+    {
+      "id": "005",
+      "name": "A5V1",
+      "usd_path": "assets/usd/rigid_objects/A5V1/usd/A5V1const.usd"
+    },
+    {
+      "id": "006",
+      "name": "A6V1",
+      "usd_path": "assets/usd/rigid_objects/A6V1/usd/A6V1const.usd"
+    },
+    {
+      "id": "007",
+      "name": "B19V2",
+      "usd_path": "assets/usd/rigid_objects/B19V2/usd/B19V2const.usd"
+    },
+    {
+      "id": "008",
+      "name": "B23V2",
+      "usd_path": "assets/usd/rigid_objects/B23V2/usd/B23.1.usd"
+    },
+    {
+      "id": "009",
+      "name": "B31V2",
+      "usd_path": "assets/usd/rigid_objects/B31V2/usd/B31V2const.usd"
+    },
+    {
+      "id": "010",
+      "name": "C16V1",
+      "usd_path": "assets/usd/rigid_objects/C16V1/usd/C16V1const.usd"
+    },
+    {
+      "id": "011",
+      "name": "C21V1",
+      "usd_path": "assets/usd/rigid_objects/C21V1/usd/C21V1const.usd"
+    },
+    {
+      "id": "012",
+      "name": "C7V1",
+      "usd_path": "assets/usd/rigid_objects/C7V1/usd/C7V1const.usd"
+    },
+    {
+      "id": "013",
+      "name": "E18V1",
+      "usd_path": "assets/usd/rigid_objects/E18V1/usd/E18V1const.usd"
+    },
+    {
+      "id": "014",
+      "name": "F10V1",
+      "usd_path": "assets/usd/rigid_objects/F10V1/usd/F10V1const.usd"
+    },
+    {
+      "id": "015",
+      "name": "F16V2",
+      "usd_path": "assets/usd/rigid_objects/F16V2/usd/F16V2const.usd"
+    }
+  ]
+}

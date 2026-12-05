@@ -1,0 +1,2 @@
+docs/*.md whitespace=-trailing-space
+patches/*.patch whitespace=-trailing-space

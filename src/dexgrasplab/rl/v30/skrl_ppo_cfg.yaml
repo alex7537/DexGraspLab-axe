@@ -1,0 +1,62 @@
+seed: 42
+
+models:
+  separate: True
+  policy:
+    # TanhExecution maps latent samples to bounded commands exactly once.
+    class: TanhGaussianMixin
+    clip_actions: False
+    clip_log_std: True
+    min_log_std: -5.0
+    max_log_std: 1.0
+    initial_log_std: -0.5
+    network:
+      - name: net
+        input: OBSERVATIONS
+        layers: [512, 256, 128]
+        activations: elu
+    output: ACTIONS
+  value:
+    class: DeterministicMixin
+    clip_actions: False
+    network:
+      - name: net
+        input: OBSERVATIONS
+        layers: [512, 256, 128]
+        activations: elu
+    output: ONE
+
+memory:
+  class: RandomMemory
+  memory_size: -1
+
+agent:
+  class: PPO
+  rollouts: 64
+  learning_epochs: 3
+  mini_batches: 16
+  discount_factor: 0.99
+  gae_lambda: 0.95
+  learning_rate: 5.0e-04
+  learning_rate_scheduler: KLAdaptiveLR
+  learning_rate_scheduler_kwargs:
+    kl_threshold: 0.012
+  observation_preprocessor: null
+  value_preprocessor: RunningStandardScaler
+  grad_norm_clip: 1.0
+  ratio_clip: 0.2
+  value_clip: 0.0
+  entropy_loss_scale: 0.01
+  value_loss_scale: 2.0
+  # The fixed episode deadline ends the attempt; do not add continuation value.
+  time_limit_bootstrap: False
+  experiment:
+    directory: "a2d_grasp_v30"
+    experiment_name: "quadratic_force"
+    write_interval: 64
+    checkpoint_interval: 5000
+
+trainer:
+  class: SequentialTrainer
+  timesteps: 100000
+  environment_info: log
